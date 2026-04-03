@@ -1,0 +1,79 @@
+/* Colors and fonts */
+body {
+  background-color: rgb(15, 15, 15); /* fond noir */
+  color: rgb(220, 220, 220);
+  font-family: Helvetica, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+h1, h2, h3 {
+  color: rgb(255, 255, 255);
+  letter-spacing: 1px;
+}
+h1 {
+  font-size: 28px;
+}
+h2 {
+  font-size: 20px;
+  font-weight: lighter;
+}
+a {
+  color: rgb(0, 181, 107); /* vert Uber */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a:hover {
+  color: rgb(0, 230, 130);
+}
+/* Container */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+/* Cards */
+.card-white {
+  background-color: rgb(25, 25, 25); /* cartes sombres */
+  border-radius: 8px;
+  border-left: 4px solid rgb(0, 181, 107); /* accent vert */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  margin-bottom: 20px;
+}
+.card-white:hover {
+  box-shadow: 0 10px 40px rgba(0, 181, 107, 0.15);
+  transition: box-shadow 0.3s ease;
+}
+/* Text center */
+.text-center {
+  text-align: center;
+}
+/* Image */
+.img-circle {
+  width: 150px;
+  border-radius: 50%;
+  margin: 20px 0px;
+  border: 3px solid rgb(0, 181, 107);
+}
+/* Button */
+.btn-blue {
+  color: rgb(15, 15, 15);
+  background-color: rgb(0, 181, 107);
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+.btn-blue:hover {
+  background-color: rgb(0, 230, 130);
+  color: rgb(15, 15, 15);
+}
+/* List inline */
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+.list-inline > li {
+  display: inline;
+  padding: 0px 20px;
+}
